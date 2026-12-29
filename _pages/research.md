@@ -31,13 +31,13 @@ Martha Wilfahrt. 2021. [Precolonial Legacies in Postcolonial Politics: Represent
 Journal Articles 
 -------
 
-Natalie Letsa and Martha Wilfahrt.  Forthcoming. [Colonial Legacies, Collective Efficacy, and Rural Development: Evidence from the Togo-Ghana Border] (_Comparative Political Studies_)
-
-[Colonial Legacies, Collective Efficacy, and Rural Development: Evidence from the Togo-Ghana Border]: https://doi.org/10.1177/00104140261418613
-
 Leonardo Arriola, Dominika Koter and Martha Wilfahrt. Forthcoming. [Unspoken Hierarchies: The Enduring Effects of Caste Discrimination in Africa][]  _Perspectives on Politics_.
 
 [Unspoken Hierarchies: The Enduring Effects of Caste Discrimination in Africa]: https://doi.org/10.1017/S153759272510371X
+
+Natalie Letsa and Martha Wilfahrt.  2026. [Colonial Legacies, Collective Efficacy, and Rural Development: Evidence from the Togo-Ghana Border] (_Comparative Political Studies_) 60(1), pp. 153-189. 
+
+[Colonial Legacies, Collective Efficacy, and Rural Development: Evidence from the Togo-Ghana Border]: https://doi.org/10.1177/00104140261418613
 
 Martha Wilfahrt. 2026. [A Precolonial Paradox: Rethinking Political Centralization and Its Legacies][] _American Political Science Review_ 120(2), pp. 419-438. 
 
